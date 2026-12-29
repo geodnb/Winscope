@@ -26,7 +26,7 @@ It's a sister project to [AirScope](https://github.com/geodnb/AirScope), the Wi-
 
 ---
 
-<img width="2536" height="1403" alt="image" src="https://github.com/user-attachments/assets/8b56ca2c-0382-42ca-b81d-5ff1377e4e71" />
+<img width="2536" height="1403" alt="image" src="docs/images/winscope-dashboard.png" />
 
 
 ## Contents
